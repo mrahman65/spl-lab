@@ -12,17 +12,17 @@ The purpose of this project is to apply the C programming concepts learned throu
 
 | Information | Details |
 |---|---|
-| Student Name | |
-| Student ID | |
-| Section | |
-| GitHub Username | |
-| Project Title | |
+| Student Name |MD ARAFAT RAHMAN |
+| Student ID |0112620184 |
+| Section |F |
+| GitHub Username |mrahman65 |
+| Project Title ||
 
 ---
 
 ## 2. Project Overview
 
-**Project Title:**
+**Project Title:**Green Campus Waste management system.
 
 **Problem Statement:**
 
