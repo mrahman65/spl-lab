@@ -17,16 +17,13 @@ Many  students find difficulties to find books and waste
 their times.
 
 ### 3. Project Objectives
-What do you want to achieve through this project?
 Easy to find books and if the book is not here then
 student can move on and don't waste time by finding it.
 
 ### 4. Proposed Solution
-Briefly explain how your program will solve the problem.
 This program will collect all data from library about 
 where the books are and then student can find easily.
-### 5. Target Users
-Who will use your program?
+### 5. Target User
 Mainly students of many educational instituition,also 
 for public library.
 ### 6. Expected Outcome
