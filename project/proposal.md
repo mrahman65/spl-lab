@@ -2,7 +2,7 @@
 ## Project Proposal
 
 ### 1. Project Title
- Waste management.
+ 
 
 ### Group Members
 
