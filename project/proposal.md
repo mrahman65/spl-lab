@@ -2,14 +2,14 @@
 ## Project Proposal
 
 ### 1. Project Title
- Library book finder
+ Library book finder.
 
 ### Group Members
 
 | No. | Name | Student ID | GitHub Username | Responsibility |
 |---|---|---|---|---|
 | 01 |MD Arafat Rahman |0112620184|mrahman65||
-| 02 |Khaled Rahman |0112620633 | | |
+| 02 |Khaled Rahman |0112620633|khaledrahman02| |
 | 03 | | | | |
 
 ### 2. Problem Statements
