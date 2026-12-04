@@ -2,7 +2,7 @@
 ## Project Proposal
 
 ### 1. Project Title
- Library book finder.
+ Library book finder
 
 ### Group Members
 

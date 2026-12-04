@@ -16,13 +16,13 @@ The purpose of this project is to apply the C programming concepts learned throu
 | Student ID |0112620184 |
 | Section |F |
 | GitHub Username |mrahman65 |
-| Project Title |Find the book|
+| Project Title |Library book finder|
 
 ---
 
 ## 2. Project Overview
 
-**Project Title:**Find the book.
+**Project Title:**Library book finder.
 
 **Problem Statement:**
 
