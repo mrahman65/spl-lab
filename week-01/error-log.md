@@ -3,8 +3,8 @@
 
 | Problem | Error Type | What Went Wrong? | How I Fixed It |
 |---|---|---|---|
-| | Syntax | | |
-| | Logical | | |
+|2 |syntax|Can't find '\'before a word|Used \\ inside printf to show \ |
+|3 |Runtime|Not getting negative value of short int |used %lu instead of %zu  |
 | | Runtime | | |
 
 ## My Most Important Mistake
